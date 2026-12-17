@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フリーランスの確定申告 準備度チェック｜そうすけ記帳代行</title>
+<meta name="description" content="12〜13問に答えると、2026年分の確定申告の準備度と、残りのやることリストがわかります。登録不要、無料。">
+<link rel="canonical" href="https://sousuke-kityou.com/freelance-check/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="そうすけ記帳代行">
+<meta property="og:title" content="フリーランスの確定申告 準備度チェック">
+<meta property="og:description" content="12〜13問に答えると、2026年分の確定申告の準備度と、残りのやることリストがわかります。登録不要、無料。">
+<meta property="og:url" content="https://sousuke-kityou.com/freelance-check/">
+<meta property="og:image" content="https://sousuke-kityou.com/assets/img/ogp-freelance-check.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:light-dark(#c01f5b,#861342);--deep:light-dark(#8f1141,#5c0b2c);--bg:light-dark(#fff,#210a15);--ink:light-dark(#33101f,#ffeef4);--sub:light-dark(#6f4a59,#dfb4c4);--line:light-dark(#ecd0da,#67304a);--soft:light-dark(#fdeff4,#3a1426);--red:light-dark(#c01f5b,#ff8db4);--btn:light-dark(#c01f5b,#ffb3cc);--btnink:light-dark(#fff,#210a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.7 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2{font-weight:900;line-height:1.3;text-wrap:balance;word-break:auto-phrase}
+button,a.btn{font-family:inherit;font-size:16px;font-weight:700;line-height:1.4;min-height:48px;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{width:min(100% - 36px,680px);margin-inline:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;padding-top:26px;overflow:hidden}
+h1{font-size:clamp(27px,7.4vw,42px)}header p{margin-top:8px;color:#ffe6ee}
+.files{display:flex;align-items:flex-end;gap:4px;height:112px;margin:18px 14px 0}
+.files i{flex:1;height:40%;border:2px dashed #f2a3bf;border-bottom:0;border-radius:4px 4px 0 0;transition:height .35s,background .35s;position:relative}
+.files i.now{border:2px solid #fff;border-bottom:0}
+.files .y,.files .h,.files .n{border:0;background:#fff}.files .y{height:100%}.files .h{height:66%;background:#ffc9da}.files .n{height:22%;background:#ffd35c}
+.files .y::after{content:"済";position:absolute;top:9px;left:50%;translate:-50%;width:21px;height:21px;border:2px solid #c01f5b;border-radius:50%;color:#c01f5b;font:900 11px/17px "Zen Kaku Gothic New",sans-serif;text-align:center;font-style:normal}
+.front{background:var(--deep);border-radius:10px 10px 0 0;padding:13px 18px;display:flex;justify-content:space-between;gap:12px;font-weight:700;position:relative}
+</style>
+<header><div class="in"><h1>フリーランスの確定申告 準備度チェック</h1><p id="lead">SNS発信、動画、制作、ハンドメイドの人向け。2026年分の準備がどこまで進んでいるかわかります。</p>
+<div class="files" id="files" role="img" aria-label="準備の進み具合"></div><div class="front"><span>2026年分 確定申告</span><span id="count"></span></div></div></header>
+<style>
+main{padding:28px 0 48px}h2{font-size:clamp(22px,5.8vw,30px)}h2:focus{outline:0}
+.hint{color:var(--sub);margin-top:10px}fieldset{border:0;padding:0;margin:0 0 26px}legend{font-weight:900;font-size:19px;padding:0;margin-bottom:10px}
+.opts{display:grid;gap:10px;margin-top:20px}fieldset .opts{margin-top:0}
+.opts button{width:100%;text-align:left;padding:13px 16px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);display:flex;gap:4px 12px;align-items:center}
+.opts button:hover{border-color:var(--btn)}.opts button[aria-pressed=true]{border-color:var(--btn);background:var(--soft)}
+.opts button::before{content:"";flex:none;width:20px;height:20px;border:2px solid var(--sub);border-radius:50%}.opts button[aria-pressed=true]::before{border:6px solid var(--btn)}
+.go{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:13px 20px;border:0;border-radius:10px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:700}
+.go:disabled{opacity:.45;cursor:not-allowed}.txt{border:0;background:none;color:var(--btn);padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+</style>
+<main class="in">
+<section id="start">
+<fieldset><legend>インボイス登録、または消費税の申告は？</legend><div class="opts" id="tax"></div></fieldset>
+<button class="go" id="begin" disabled>チェックを始める</button>
+<p class="hint">10問ほど、2分くらいで終わります。答えはこの端末の中だけに残り、どこにも送られません。</p>
+</section>
+<section id="quiz" hidden><h2 id="q" tabindex="-1"></h2><p class="hint" id="qh"></p><div class="opts" id="ans"></div><button class="txt" id="back">前に戻る</button></section>
+<style>
+.score{display:flex;align-items:center;gap:18px}.score b{flex:none;font-size:clamp(58px,18vw,92px);line-height:1;font-weight:900;color:var(--red);font-variant-numeric:tabular-nums}.score b small{font-size:.42em}
+.days{display:grid;grid-template-columns:1fr 1fr;border-block:2px solid var(--ink);margin:22px 0 30px}.days div{padding:12px 0}.days div+div{border-left:1px solid var(--line);padding-left:16px}.days span{display:block;font-size:14px;color:var(--sub)}.days strong{font-size:20px;font-weight:900}
+h3{font-size:21px;font-weight:900}.todo{list-style:none;padding:0;margin:10px 0 18px}.todo li{border-bottom:1px solid var(--line)}
+.todo label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:15px 0;cursor:pointer}.todo input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--btn)}
+.todo strong{display:block;font-size:17px;line-height:1.5}.todo em{font-style:normal;font-weight:700;font-size:14px;color:var(--red)}.todo p{color:var(--sub);font-size:15px}.todo :checked+div{opacity:.55}.todo :checked+div strong{text-decoration:line-through}
+.done{color:var(--sub);margin:22px 0 0}.help{background:var(--soft);border-radius:12px;padding:22px 20px;margin:30px 0 12px}.help p{margin:8px 0 16px}.copy{background:none;border:2px solid var(--btn);color:var(--btn)}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--sub);font-size:14px}footer p+p{margin-top:8px}footer a{color:inherit}
+</style>
+<section id="result" hidden>
+<div class="score"><b><span id="pct"></span><small>%</small></b><h2 id="head" tabindex="-1"></h2></div>
+<div class="days"><div><span>所得税の期限</span><strong>2027年3月15日</strong><span id="left1"></span></div><div id="ct"><span>消費税の期限</span><strong>2027年3月31日</strong><span id="left2"></span></div></div>
+<h3 id="th">やることリスト</h3><ul class="todo" id="todo"></ul>
+<button class="go copy" id="copy">リストをコピー</button>
+<p class="done" id="done"></p>
+<div class="help"><h3 id="ht"></h3><p id="hp"></p><div id="links" class="opts" style="margin:0"></div></div>
+<button class="txt" id="edit">答えを直す</button>　<button class="txt" id="reset">最初からやり直す</button>
+</section></main>
+<footer class="in"><p>準備の進み具合を見るための目安です。税額や申告が必要かどうかの判断はできません。税務の判断は、税務署か税理士に確認してください。</p><p>期限の出典：<a href="https://www.nta.go.jp/taxes/nozei/nofu/24200042/noufu_kigen.htm">国税庁 主な国税の納期限</a></p><p><a href="/">そうすけ記帳代行のサイトへ</a>　<a href="/privacy.html">プライバシーポリシー</a></p></footer>
+<script>{
+// ▼ 相談先のリンク。LINEやココナラのURLはここに足す
+const LINKS=[['LINEで相談する','https://line.me/R/ti/p/@200nuqpu'],['Instagramで相談する','https://www.instagram.com/sousuke_kityou/']];
+const $=i=>document.getElementById(i),KEY='junbi2026f',KIND='f';
+const TAX=[['y','ある'],['n','ない'],['u','わからない']];
+const A=[['y','できている'],['h','途中まで'],['n','まだ'],['x','自分には関係ない']];
+// id, 対象, 配点, 質問, 補足, 時期, やること, 説明
+const Q=[
+['stock','s',2,'年末の棚卸の準備はできていますか？','12月31日時点で売れ残っている商品を数え、仕入値で一覧にします。','12月31日が基準','在庫を数えて棚卸表を作る','仕入を全額経費にすると、売れ残りの分だけ利益が少なく出てしまいます。FBA倉庫の在庫も忘れずに。'],
+['sale','s',2,'すべての販路の売上データがありますか？','メルカリ、Amazon、ヤフオクなど、1月〜12月の販売履歴です。','1月中','全販路の販売履歴を保存する','入金額ではなく、手数料を引かれる前の「売れた金額」で記録します。手数料は別に経費にします。'],
+['buy','s',1,'仕入のレシートや注文履歴はそろっていますか？','店舗、ネット、フリマアプリでの仕入すべてです。','1月中','仕入の記録を集める','レシートがない仕入は、注文履歴や取引画面を保存します。'],
+['inv','f',2,'1年分の売上の記録がありますか？','案件の報酬、広告収入、アフィリエイト、作品の販売などすべてです。','1月中','売上を収入源ごとに書き出し、入金と照らし合わせる','振込額ではなく、手数料や源泉税を引かれる前の金額が売上です。'],
+['with','f',1,'源泉徴収された金額がわかりますか？','案件の報酬、原稿料、デザイン料などは、税金が引かれて振り込まれることがあります。','1月中','引かれた源泉税を取引先ごとに集計する','支払調書は届かないこともあります。請求額と入金額の差から自分で確認しておきます。'],
+['gift','f',1,'提供してもらった商品やサービスを書き出しましたか？','PR案件でもらった商品、無料招待、無料体験などです。','1月中','もらった商品やサービスを一覧にする','お金でなくても収入に入ることがあります。品名、時期、だいたいの値段を書き、扱いは税務署か税理士に確認します。'],
+['mat','f',1,'材料や作品の在庫を数える準備はできていますか？','ハンドメイドやグッズ販売をしている人向けです。','12月31日が基準','材料と作品の在庫を数えて一覧にする','年末に残っている分は、今年の経費にならず来年に回ります。'],
+['late','*',1,'年内の仕事で、入金が来年になる分を拾えていますか？','12月に納品や投稿をして、振込は1月以降というものです。','1月前半','年をまたぐ売上を書き出す','入金前でも、原則として今年の売上に入ります。'],
+['bank','*',1,'口座とカードの明細は1年分ありますか？','仕事に使ったものすべて、1月〜12月分です。','1月中','口座とカードの明細を保存する','古い明細は見られなくなることがあるので、早めに保存しておきます。'],
+['exp','*',1,'経費の領収書は整理できていますか？','撮影小物、編集ソフト、材料、交通費などです。','1月中','領収書を月ごとにまとめる','メールやサイトで受け取った領収書は、データのまま保存が必要です。'],
+['home','*',1,'家賃やスマホ代の、仕事で使う割合は決めましたか？','自宅で撮影、編集、制作をしている人の家賃、電気、通信費などです。','1月中','仕事で使う割合と、その根拠を決める','「部屋の面積」や「使う時間」など、説明できる計算をメモに残します。'],
+['big','*',1,'10万円以上の買い物を書き出しましたか？','パソコン、カメラ、スマホなどです。','1月中','10万円以上の買い物を一覧にする','一度に全額を経費にできないことがあります。買った日と金額を書いておきます。'],
+['book','*',3,'帳簿の入力はどこまで進んでいますか？','会計ソフトや帳簿に、売上と経費を入れる作業です。','2月前半まで','1年分の売上と経費を入力する','いちばん時間がかかる作業です。入力後は、帳簿の残高と通帳の残高が合うかも確認します。'],
+['ded','*',1,'控除の書類はそろっていますか？','国民年金、国民健康保険、生命保険、iDeCo、ふるさと納税などです。','2月前半まで','控除の証明書を1か所に集める','確定申告をするとワンストップ特例は使えなくなるため、ふるさと納税も申告に入れます。'],
+['etax','*',1,'提出の準備はできていますか？','マイナンバーカード、暗証番号、e-Taxの利用などです。','2月前半まで','e-Taxで提出できるか試しておく','カードの電子証明書には期限があります。暗証番号とあわせて確認します。'],
+['ctax','t',1,'消費税の計算方法は確認しましたか？','課税方式によって、必要な集計が変わります。','1月中','消費税の計算方法を確認する','インボイス登録をした人は、売上が1,000万円以下でも申告が必要です。使える方式は税務署か税理士に確認します。']];
+const TU=['','',0,'','','早めに','消費税の申告が必要か確認する','インボイス登録の有無と、2年前の売上が1,000万円を超えていたかを確認します。迷ったら税務署へ。'];
+let s={v:'start',tax:'',i:0,a:{},c:{}};
+const list=()=>Q.filter(q=>q[1]==='*'||(q[1]==='t'?s.tax==='y':q[1]===KIND));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const opts=(el,arr,val,fn)=>{el.innerHTML=arr.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${val===k}">${t}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(b)fn(b.dataset.k)}};
+const todos=()=>{const r=list().filter(q=>'hn'.includes(s.a[q[0]]||'-')).map(q=>({id:q[0],due:q[5],t:q[6],d:q[7],h:s.a[q[0]]==='h'}));if(s.tax==='u')r.unshift({id:'tu',due:TU[5],t:TU[6],d:TU[7]});return r};
+function draw(focus){
+ const L=list(),on=s.v;
+ ['start','quiz','result'].forEach(k=>$(k).hidden=k!==on);
+ $('lead').hidden=on!=='start';
+ $('files').innerHTML=L.map((q,i)=>{const a=s.a[q[0]];return a==='x'?'':`<i class="${a||''}${on==='quiz'&&i===s.i&&!a?' now':''}"></i>`}).join('');
+ $('count').textContent=on==='start'?`全${L.length}問`:on==='quiz'?`${s.i+1} / ${L.length}問`:'チェック完了';
+ if(on==='start'){opts($('tax'),TAX,s.tax,k=>{s.tax=k;draw()});$('begin').disabled=!s.tax}
+ if(on==='quiz'){const q=L[s.i];$('q').textContent=q[3];$('qh').textContent=q[4];
+  opts($('ans'),A,s.a[q[0]],k=>{s.a[q[0]]=k;if(s.i<L.length-1)s.i++;else s.v='result';draw(1)});if(focus)$('q').focus({preventScroll:true})}
+ if(on==='result'){
+  const u=L.filter(q=>s.a[q[0]]!=='x'),max=u.reduce((n,q)=>n+q[2]*2,0),got=u.reduce((n,q)=>n+q[2]*({y:2,h:1}[s.a[q[0]]]||0),0),p=max?Math.floor(got/max*100):100,T=todos();
+  $('pct').textContent=p;
+  $('head').textContent=!u.length?'当てはまる作業はありませんでした':!T.length?'準備はばっちりです':p>=70&&s.a.book==='y'?'あと少しで申告書に進めます':p>=35?'順番に片づければ間に合います':'今から始めるのが大事です';
+  const now=new Date(),day=(m,d)=>Math.round((new Date(2027,m-1,d)-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5),f=n=>n>0?`あと${n}日`:n===0?'今日まで':'期限を過ぎています';
+  $('ct').hidden=s.tax==='n';$('left1').textContent=f(day(3,15));$('left2').textContent=f(day(3,31));
+  $('th').textContent=T.length?`やることリスト（${T.length}件）`:'残っている作業はありません';
+  $('todo').innerHTML=T.map(x=>`<li><label><input type="checkbox" id="c-${x.id}" ${s.c[x.id]?'checked':''}><div><em>${x.due}${x.h?'・途中':''}</em><strong>${x.t}</strong><p>${x.d}</p></div></label></li>`).join('');
+  $('copy').hidden=!T.length;$('copy').textContent='リストをコピー';
+  const D=u.filter(q=>s.a[q[0]]==='y');$('done').textContent=D.length?`できていること ${D.length}件。重い作業ほど配点を高くして計算しています。`:'重い作業ほど配点を高くして計算しています。';
+  const b='hn'.includes(s.a.book||'-');$('ht').textContent=b?'入力が間に合わなさそうなら':'わからないことがあれば';
+  $('hp').textContent=b?'1年分の売上と経費の入力は、そうすけ記帳代行がまとめてお手伝いできます。資料がばらばらのままでも大丈夫です。':'資料の整理や帳簿のことは、そうすけ記帳代行に気軽に聞いてください。';
+  $('links').innerHTML=LINKS.map(([t,h])=>`<a class="go btn" href="${h}">${t}</a>`).join('');
+  if(focus)$('head').focus({preventScroll:true})}
+ if(focus)scrollTo(0,0);save()}
+$('begin').onclick=()=>{s.v='quiz';s.i=0;draw(1)};
+$('back').onclick=()=>{s.i?s.i--:s.v='start';draw(1)};
+$('edit').onclick=()=>{s.v='quiz';s.i=0;draw(1)};
+$('reset').onclick=()=>{s={v:'start',tax:'',i:0,a:{},c:{}};draw(1)};
+$('todo').onchange=e=>{s.c[e.target.id.slice(2)]=e.target.checked;save()};
+$('copy').onclick=async()=>{const t='確定申告のやることリスト\n'+todos().map(x=>`${s.c[x.id]?'☑':'□'} ${x.t}（${x.due}）`).join('\n')+'\n\n所得税の期限：2027年3月15日';
+ try{await navigator.clipboard.writeText(t);$('copy').textContent='コピーしました'}catch(e){$('copy').textContent='コピーできませんでした'}};
+const boot=d=>{try{const o=d&&d.v?d:JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.a&&o.c)s={...s,...o}}catch(e){}
+ if(s.v!=='start'&&!s.tax)s.v='start';if(s.i>=list().length)s.i=0;draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>s);hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
